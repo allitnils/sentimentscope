@@ -1,0 +1,30 @@
+Package: sentimentscope
+Title: Multi-Method Sentiment Analysis and Topic Modelling Shiny Dashboard
+Version: 0.1.0
+Authors@R: person("Ivan", "Ocampo", email = "ivan@ivanocampo.com", role = c("aut", "cre"),
+    comment = c(ORCID = "0000-0002-8532-0673"))
+Description: Interactive Shiny dashboard for text analytics — multi-method sentiment scoring
+    (Bing, AFINN, sentimentr), LDA topic modelling, and word cloud visualisation.
+    Supports CSV upload, RSS ingestion, and direct text paste.
+License: MIT
+Encoding: UTF-8
+Depends:
+    R (>= 4.2.0)
+Imports:
+    shiny (>= 1.7.0),
+    shinydashboard,
+    dplyr,
+    tidytext,
+    sentimentr,
+    ggplot2,
+    plotly,
+    wordcloud2,
+    topicmodels,
+    tidyr,
+    stringr,
+    DT,
+    readr,
+    httr,
+    xml2,
+    scales,
+    lubridate
